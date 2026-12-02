@@ -1,0 +1,10 @@
+App/*.xcodeproj
+*.noindex/
+.build/
+.swiftpm/
+.DS_Store
+xcuserdata/
+docs/superpowers/
+design/*-check.png
+.env
+*.local.*
